@@ -10,3 +10,11 @@ rem布局
 
 路由文件按功能模块分开
 pages下的第一级目录为模块
+
+目录结构
+`
+-src
+--pages
+--components
+--common
+`
