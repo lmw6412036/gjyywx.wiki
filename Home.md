@@ -20,3 +20,5 @@ pages下的第一级目录为模块
 ```
 
 ### 参考文档
+[weui.js](https://github.com/Tencent/weui.js/blob/master/docs/README.md)
+
