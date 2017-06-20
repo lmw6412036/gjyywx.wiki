@@ -23,3 +23,5 @@ pages下的第一级目录为模块
 [weui.js](https://github.com/Tencent/weui.js/blob/master/docs/README.md)
 
 [weui](https://github.com/Tencent/weui/wiki)
+
+[项目附带基础组件库](https://github.com/lmw6412036/weui-for-vue),长期继续更新，特扬前端团队维护
