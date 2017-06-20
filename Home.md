@@ -3,7 +3,7 @@ Welcome to the gjyywx wiki!
 用vue-cli构建
 
 rem布局
-页面统一width:16rem
+页面统一width:20rem
 
 路由文件按功能模块分开
 pages下的第一级目录为模块
