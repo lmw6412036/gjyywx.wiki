@@ -26,4 +26,6 @@ pages下的第一级目录为模块
 
 [d3-time-format](https://www.npmjs.com/package/d3-time-format)
 
+[vue-bus](https://www.npmjs.com/package/bus-for-vue)
+
 [项目附带基础组件库weui-for-vue](https://github.com/lmw6412036/weui-for-vue),长期继续更新，特扬前端团队维护
