@@ -26,6 +26,8 @@ pages下的第一级目录为模块
 
 [d3-time-format](https://www.npmjs.com/package/d3-time-format)
 
+[d3-queue](https://www.npmjs.com/package/d3-queue)
+
 [vue-bus](https://www.npmjs.com/package/bus-for-vue)
 
 [js-data-type](https://www.npmjs.com/package/js-data-type)
