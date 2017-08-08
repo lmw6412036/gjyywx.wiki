@@ -1,5 +1,10 @@
 ### rem自适应布局原理可以自行检索
 
+#### 安装
+```bash
+npm i -D px2rem-loader
+```
+
 #### 1、记住设置的unitPx的值（建议长期使用某个固定值），注意该值最好大于12（由于webkit内核不支持小于12px的字体）
 
 #### 2、在页面加载时，我们可以根据设备实际的宽度与设计稿的比值，动态的去设置rem的值：
@@ -22,7 +27,7 @@ document.getElementsByName('viewport')[0].content = 'initial-scale='+ sc +', max
 
 #### 4、更改webpack配置文件（基于vue-cli构建的）
 ```bash
-util.js
+utils.js
 +var px2rem = {
 +    loader: "px2rem-loader",
 +    options:{
