@@ -32,4 +32,7 @@ pages下的第一级目录为模块
 
 [js-data-type](https://www.npmjs.com/package/js-data-type)
 
+[storage](https://github.com/ustbhuangyi/storage)
+
 [项目附带基础组件库weui-for-vue](https://github.com/lmw6412036/weui-for-vue),长期继续更新，特扬前端团队维护
+
